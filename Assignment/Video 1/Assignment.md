@@ -1,5 +1,7 @@
 # Video 1 Assignment: Designing AI Support for a Grocery Delivery Company
 
+**Total marks: 30**
+
 ## Overview
 
 This assignment evaluates your understanding of the fundamental concepts introduced in Google Agent Development Kit (ADK). Rather than implementing code, you will analyze realistic scenarios and make design decisions about when to use LLMs, agents, multi-agent systems, and Google ADK.
@@ -41,9 +43,6 @@ The company runs on Google Cloud. Its developers know Java. A delivery partner a
 
 ## Expected outcome
 A design report in which each choice has a reason and at least one trade-off is recognised. More than one answer can earn full marks if it is well justified.
-
-## Total Marks
-**30 Marks**
 
 ## Submission Instructions
 Submit one file named `video1_<your_name>.md` or `.pdf`, with headings Task 1 to Task 5.
