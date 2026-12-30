@@ -24,12 +24,12 @@ The quizzes are submitted separately as Google Docs in the shared Drive folder.
 
 ## Setup
 
-You need Python 3.10 or later and a Gemini API key.
+You need Python 3.11 or later and a Gemini API key.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install google-adk
+pip install "google-adk[mcp]==2.12.0"
 ```
 
 Each solution file explains which files to create and how to run them. Some assignments may need extra packages, which are listed in that assignment.
