@@ -34,7 +34,7 @@ pip install "google-adk[mcp]==2.12.0"
 
 Each solution file explains which files to create and how to run them. Some assignments may need extra packages, which are listed in that assignment.
 
-Store your key in a `.env` file inside the agent folder:
+Store your key in a `.env` file in the location given by each solution file:
 
 ```
 GOOGLE_API_KEY=your-key

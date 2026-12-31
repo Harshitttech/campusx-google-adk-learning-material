@@ -42,4 +42,4 @@ Library-wide discount: 10%. Test members: `meera` and `arjun`.
 The list matches every successful add and remove. The deposit for Wings of Fire alone is ₹270. `meera`'s new session keeps her name and language but has an empty list. `arjun` sees the discount but none of her details. No `temp:` key remains in stored state.
 
 ## Submission
-Submit `library_agent/agent.py`, `library_agent/__init__.py`, `run_agent.py` and `report.md` (Tasks 1 and 7, plus terminal output), and Do not submit `.env`.
+Submit `library_agent/agent.py`, `library_agent/__init__.py`, `run_agent.py` and `report.md` (Tasks 1 and 7, plus terminal output). Do not submit `.env`.
