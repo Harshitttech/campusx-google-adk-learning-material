@@ -16,7 +16,7 @@ You will be able to:
 - handle tokens safely and test what the agent is not allowed to do
 
 ## Inputs
-- Two short meeting notes that you write, saved in `club_files/notes/`
+- Two short meeting notes that you write, saved in `digest_agent/club_files/notes/`
 - A test GitHub repository of your own with at least two open issues and one open pull request
 - GitHub MCP server URL: `https://api.githubcopilot.com/mcp/`
 - Filesystem MCP server: `@modelcontextprotocol/server-filesystem@2.4.0`
@@ -30,7 +30,7 @@ You will be able to:
 6. **Reflect (3 marks):** A teammate wants every tool from both servers exposed "in case we need it". Respond with two reasons.
 
 ## Constraints
-- Use `google-adk[mcp]==2.12.0`, Python 3.11 or later, and Node.js with npm.
+- Use `google-adk[mcp]==2.12.0`, Python 3.11 or later, and Node.js 24 or later with npm.
 - Do not write your own function tools or MCP server, and do not add a shell server.
 - No token in code, screenshots or Git.
 - In ADK 2.12.0 the class is `McpToolset` (`MCPToolset` is the older name).

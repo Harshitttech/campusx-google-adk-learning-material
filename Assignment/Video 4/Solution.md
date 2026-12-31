@@ -9,6 +9,8 @@
 ## Tasks 2 to 4: Code
 
 ### Setup
+Requires Python 3.11 or later and Node.js 24 or later.
+
 ```bash
 pip install "google-adk[mcp]==2.12.0"
 node -v && npm -v
@@ -48,7 +50,10 @@ DIGEST_DIR = AGENT_DIR / "club_files" / "digests"
 NOTES_DIR.mkdir(parents=True, exist_ok=True)
 DIGEST_DIR.mkdir(parents=True, exist_ok=True)
 
-REPO = os.getenv("GITHUB_REPO", "owner/repository")
+TOKEN = os.getenv("GITHUB_TOKEN")
+REPO = os.getenv("GITHUB_REPO")
+if not TOKEN or not REPO:
+    raise ValueError("Set GITHUB_TOKEN and GITHUB_REPO in digest_agent/.env")
 FS_PACKAGE = "@modelcontextprotocol/server-filesystem@2.4.0"
 
 
@@ -73,7 +78,7 @@ digest_writer = filesystem_toolset(DIGEST_DIR, ["write_file"], confirm=True)
 github_reader = McpToolset(
     connection_params=StreamableHTTPConnectionParams(
         url="https://api.githubcopilot.com/mcp/",
-        headers={"Authorization": f"Bearer {os.getenv('GITHUB_TOKEN', '')}"},
+        headers={"Authorization": f"Bearer {TOKEN}"},
         timeout=30,
     ),
     tool_filter=["list_issues", "list_pull_requests"],
