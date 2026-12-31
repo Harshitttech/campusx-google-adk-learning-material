@@ -30,7 +30,7 @@ You will be able to:
 6. **Reflect (3 marks):** A teammate wants every tool from both servers exposed "in case we need it". Respond with two reasons.
 
 ## Constraints
-- Use `google-adk[mcp]==2.12.0`, Python 3.10 or later, and Node.js with npm.
+- Use `google-adk[mcp]==2.12.0`, Python 3.11 or later, and Node.js with npm.
 - Do not write your own function tools or MCP server, and do not add a shell server.
 - No token in code, screenshots or Git.
 - In ADK 2.12.0 the class is `McpToolset` (`MCPToolset` is the older name).

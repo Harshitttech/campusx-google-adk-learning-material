@@ -42,6 +42,8 @@ root_agent = Agent(
     instruction="""
 Extract a complaint record from the student's message.
 Use null for anything not stated and never guess.
+List only problems the student actually mentions. Wi-Fi or network faults are
+Internet, not Electrical.
 If there is no complaint, use an empty issues list.
 Urgency: High for a safety risk or no water or power; Medium if daily use is
 affected; otherwise Low.
@@ -69,6 +71,8 @@ def teams_to_notify(record: dict) -> list[str]:
 The schema checks shape and limits. It cannot prove that the extracted facts are true.
 
 ## Task 5: Expected behaviour
+ADK leaves null fields out of the stored dictionary, so a missing key means null. Read values with `record.get(...)`.
+
 | Test | Expected |
 |---|---|
 | No name | `student_name` is null |

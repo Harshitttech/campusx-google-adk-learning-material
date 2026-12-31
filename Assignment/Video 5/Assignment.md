@@ -17,7 +17,7 @@ You will be able to:
 
 ## Tasks
 1. **Reason (4 marks):** A teammate wants to ask for JSON in the prompt and extract values with patterns. Give three specific ways this could fail for this scenario.
-2. **Design (10 marks):** Create a `Complaint` model with: student name, room number, one or more issue types (Electrical, Plumbing, Internet, Furniture, Other), days the problem has lasted (0 to 365), urgency (Low, Medium, High) and whether the warden must act. Unmentioned details must be null. Add field descriptions.
+2. **Design (10 marks):** Create a `Complaint` model with: student name, room number, one or more issue types (Electrical, Plumbing, Internet, Furniture, Other), days the problem has lasted (0 to 365), urgency (Low, Medium, High) and whether the warden must act. Unmentioned details must be null. If there is no issue, the issue list is empty. The warden field is always true or false. Add field descriptions.
 3. **Agent (6 marks):** Use the model as `output_schema` and store the result under `complaint`. State your urgency rules in the instruction.
 4. **Route (5 marks):** Write a Python function that takes the stored dictionary and returns the teams to notify. High urgency or a warden flag must include the warden.
 5. **Test and justify (5 marks):** Test (a) a complaint with no name, (b) one with two problems, (c) an issue outside your list and (d) a plain “Hi” after a real complaint. Explain what happens to state in (d), how you would avoid losing the record and why each optional field is optional.
@@ -29,7 +29,7 @@ You will be able to:
 - Room numbers may contain letters, such as B-12.
 
 ## Expected outcome
-Every reply is a record that matches the schema, missing details are null, invalid values are rejected and the routing function returns the correct teams. Model judgements such as urgency may vary at borderline cases.
+Every reply is a record that matches the schema, missing single values are null (ADK leaves null fields out of the stored state), invalid values are rejected and the routing function returns the correct teams. Model judgements such as urgency may vary at borderline cases.
 
 ## Submission
 Submit `complaint_agent/agent.py`, `complaint_agent/__init__.py` and `report.md` with test screenshots, including the State tab. Do not submit `.env`.
