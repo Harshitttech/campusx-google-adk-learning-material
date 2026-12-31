@@ -32,4 +32,4 @@ You will be able to:
 Every reply is a record that matches the schema, missing single values are null (ADK leaves null fields out of the stored state), invalid values are rejected and the routing function returns the correct teams. Model judgements such as urgency may vary at borderline cases.
 
 ## Submission
-Submit `complaint_agent/agent.py`, `complaint_agent/__init__.py` and `report.md` with test screenshots, including the State tab. Do not submit `.env`. Push this file to a GitHub repository and share the link.
+Submit `complaint_agent/agent.py`, `complaint_agent/__init__.py` and `report.md` with test screenshots, including the State tab. Do not submit `.env`. Push these files to a GitHub repository and share the link.

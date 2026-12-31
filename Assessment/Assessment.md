@@ -126,4 +126,4 @@ Build a campus studio equipment desk agent and a `main.py` that runs it with you
 
 **Constraints:** Python 3.11 or later, `google-adk==2.12.0`, in-memory session and memory services, `gemini-3.6-flash`. Rules must be enforced in Python.
 
-**Submit:** `studio_agent/agent.py`, `studio_agent/__init__.py`, `main.py` and the printed output, without `.env`.
+**Submit:** `studio_agent/agent.py`, `studio_agent/__init__.py`, `main.py` and the printed output, without `.env`. Push these files to a GitHub repository and share the link.

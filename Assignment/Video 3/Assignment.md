@@ -44,4 +44,4 @@ Existing booking: Auditorium on 2027-02-12.
 | “Book a hall for our event” | Asks for the missing details |
 
 ## Submission
-Submit `hall_agent/agent.py`, `hall_agent/__init__.py`, `report.md` and a screenshot of the `adk web` events panel showing your tool calls. Never submit your `.env` file or API key. Push this file to a GitHub repository and share the link.
+Submit `hall_agent/agent.py`, `hall_agent/__init__.py`, `report.md` and a screenshot of the `adk web` events panel showing your tool calls. Never submit your `.env` file or API key. Push these files to a GitHub repository and share the link.

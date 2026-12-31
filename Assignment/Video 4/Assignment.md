@@ -39,4 +39,4 @@ You will be able to:
 A saved digest that matches the notes and the repository, created only after approval. Attempts outside the allowed access fail safely. Wording may differ between runs.
 
 ## Submission
-Submit a folder `video4_<your_name>` containing `digest_agent/agent.py`, `digest_agent/__init__.py`, `report.md` (Tasks 1, 3 and 6, plus test evidence), your two notes and the saved digest. Do not submit `.env`. Push this file to a GitHub repository and share the link.
+Submit a folder `video4_<your_name>` containing `digest_agent/agent.py`, `digest_agent/__init__.py`, `report.md` (Tasks 1, 3 and 6, plus test evidence), your two notes and the saved digest. Do not submit `.env`. Push these files to a GitHub repository and share the link.
