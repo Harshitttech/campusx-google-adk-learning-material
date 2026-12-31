@@ -81,7 +81,7 @@ github_reader = McpToolset(
 
 root_agent = Agent(
     name="digest_agent",
-    model="gemini-3.5-flash",
+    model="gemini-3.6-flash",
     description="Writes a weekly project digest from meeting notes and GitHub.",
     instruction=(
         "You prepare a weekly digest for a college open-source club.\n"

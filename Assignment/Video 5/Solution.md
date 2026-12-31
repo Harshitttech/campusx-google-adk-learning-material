@@ -4,6 +4,8 @@
 Any three: the reply may be wrapped in a Markdown block or start with extra text; a key may appear as `room` instead of `room_number`; days may arrive as the text "three"; a key may be missing; and patterns break when students word the same problem differently.
 
 ## Tasks 2–4: Code
+Install with `pip install google-adk==2.12.0`. Create a folder `complaint_agent/` with the two files below and a `.env` file containing `GOOGLE_API_KEY=your-key`. Run `adk web` from the folder that contains `complaint_agent/`.
+
 `__init__.py`
 
 ```python
@@ -35,7 +37,7 @@ class Complaint(BaseModel):
 
 root_agent = Agent(
     name="complaint_agent",
-    model="gemini-3.5-flash",
+    model="gemini-3.6-flash",
     description="Turns hostel complaints into structured records.",
     instruction="""
 Extract a complaint record from the student's message.
@@ -77,6 +79,11 @@ The schema checks shape and limits. It cannot prove that the extracted facts are
 **Keeping the record:** Save each non-empty record to a database before the next message, or use a new session for each complaint. A design where a separate chat agent handles greetings is also valid.
 
 **Optional fields:** Students often leave out their name, room, duration or any complaint at all, so forcing values would invite guessing.
+
+## What to check, since output varies
+- Every reply matches the schema and unstated details are null.
+- Issue types are correct for clear complaints. Urgency and the warden flag may differ in borderline cases, so judge them against the written rules.
+- A safety risk, such as a sparking socket, must be High and include the warden.
 
 ## Acceptable alternatives
 - An `Enum` instead of `Literal`.

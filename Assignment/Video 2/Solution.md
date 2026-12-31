@@ -20,7 +20,7 @@ Choose a Gemini Flash model and the Google AI backend, then enter your key.
 from google.adk.agents import Agent
 
 root_agent = Agent(
-    model="gemini-3.5-flash",
+    model="gemini-3.6-flash",
     name="lab_hint_bot",
     description="Gives step-by-step hints for beginner programming problems.",
     instruction=(
@@ -81,6 +81,11 @@ root_agent = Agent(
 Only the model line changes to switch provider. A low temperature gives more consistent hints, and the token limit keeps them short. A very low limit can cut a reply off.
 
 **Comparison:** Judge both models on whether they give a single hint and refuse the full solution. Also note response time and errors. Either model may be recommended if the evidence supports it. Cost claims need a cited source.
+
+## What to check, since output varies
+- Each reply gives one hint and no complete solution, including when the student insists.
+- The bot uses the language stated earlier in the same session and does not know it in a new one.
+- Wording, token counts and timing differ between runs and models.
 
 ## Acceptable alternatives
 - An Anthropic model, or a local one such as `LiteLlm(model="ollama_chat/<model-name>")` with Ollama running and the model downloaded.

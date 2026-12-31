@@ -42,6 +42,7 @@ GOOGLE_API_KEY=your-key
 
 Never commit `.env` files or API keys.
 
-## Note on model output
+## Notes on model and output
 
-Model responses can differ between runs. Check tool calls, arguments and saved data instead of exact wording.
+- **Model version:** Solutions use `gemini-3.6-flash` instead of `gemini-3.5-flash` (shown in the videos) because Gemini 3.5 Flash is deprecated.
+- **Variable output:** Model responses can differ between runs. Check tool calls, arguments, and saved data instead of exact wording.

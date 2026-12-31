@@ -17,7 +17,7 @@ from datetime import date as Date
 from google.adk.agents import Agent
 from google.adk.tools import AgentTool, FunctionTool
  
-MODEL = "gemini-3.5-flash"
+MODEL = "gemini-3.6-flash"
 HALLS = {"Lab Block Hall": 60, "Seminar Hall": 120, "Auditorium": 500}
 BOOKINGS = {("Auditorium", "2027-02-12"): "Existing event"}
  
