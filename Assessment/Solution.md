@@ -9,16 +9,16 @@
 | 4 | D | The API server exposes endpoints for other programs. |
 | 5 | C | Code runs every time; instructions can be missed. |
 | 6 | A | An agent used as a tool returns control to the caller. |
-| 7 | D | Fewer tools save context and reduce confusion. |
+| 7 | D | Filtering removes the delete tool. Two toolsets allow confirmation for editing but not for reading. |
 | 8 | B | Discovery and calling of server tools is the core of MCP. |
 | 9 | A | Null means the value was not provided. |
 | 10 | C | Validation checks shape and limits, not truth. |
 | 11 | B | An invocation is one turn and groups its events. |
 | 12 | D | Only persistent storage survives a restart. |
-| 13 | D | `temp:` lasts for the current invocation only. |
-| 14 | B | `app:` is shared across users and sessions. |
+| 13 | D | `temp:` values are not stored, and `quote` belongs to the old session. `user:` values follow the user and the database keeps them. |
+| 14 | B | Each service stores its own data. The database keeps the state, while the in-memory service loses its memories. |
 | 15 | C | It does not depend on the model choosing to search. Search quality still depends on the memory service. |
-| 16 | A | The in-memory service replaces the stored copy of that session with its current events. |
+| 16 | A | State referenced in the instruction is supplied directly. Memory reaches the model only if it is retrieved. |
 
 ## Part B
 Give full marks for equivalent reasoning.

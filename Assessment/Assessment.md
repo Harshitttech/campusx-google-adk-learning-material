@@ -40,11 +40,11 @@
 - C. A longer system instruction
 - D. A new session for the specialist
 
-**7. An agent uses an MCP server with 40 tools and often picks the wrong one. What is the best first change?**
-- A. Give every tool a confirmation prompt
-- B. Move the server to a remote machine
-- C. Add a second copy of the same server
-- D. Filter the toolset to the tools it needs
+**7. A support agent uses one MCP server that can read, edit and delete records. It must read freely, edit only after approval and never delete. Which setup does this?**
+- A. One toolset with all three tools, requiring confirmation for each of them
+- B. One toolset with all three tools, and an instruction that forbids deleting
+- C. Two toolsets with all the tools, one requiring confirmation and one not
+- D. A read-only filtered toolset, plus an edit-only one that requires confirmation
 
 **8. Which statement about MCP is correct?**
 - A. It removes the need for any credentials
@@ -76,17 +76,17 @@
 - C. Keep the agent in a global variable
 - D. Use a persistent Session Service
 
-**13. Two tools in one turn must pass an intermediate value that should not be kept. Which key fits?**
-- A. `user:value`
-- B. `app:value`
-- C. `value`
-- D. `temp:value`
+**13. An app uses a database Session Service. In one chat, tools save `temp:quote`, `quote` and `user:tier`. After a restart, the same user starts a new chat. Which of these can it read?**
+- A. All three, since the database stores every key
+- B. `quote` and `user:tier`, but not `temp:quote`
+- C. `temp:quote` and `user:tier`, but not `quote`
+- D. `user:tier`, but neither of the other two
 
-**14. A store-wide offer must be visible to every user. Which key fits?**
-- A. `user:offer`
-- B. `app:offer`
-- C. `temp:offer`
-- D. `offer`
+**14. An app uses a database Session Service and an in-memory memory service. It stores `app:offer` in state and saves finished chats to memory. What is true after a restart?**
+- A. Both the offer and the saved chats are still available
+- B. The offer is still available, but the saved chats are not in memory
+- C. The saved chats are in memory, but the offer is not available
+- D. Neither the offer nor the saved chats are available to the app
 
 **15. A user says “suggest a dinner”. Past food allergies must be checked even though the past is not mentioned. Which tool is safer?**
 - A. `load_memory`, because it searches memory automatically on every message
@@ -94,11 +94,11 @@
 - C. `preload_memory`, because it searches automatically
 - D. `temp:` state, because it lasts between sessions
 
-**16. An in-memory service saves a session with four events. After two more events, the same session is saved with `add_session_to_memory`. What is stored for it?**
-- A. The six current events
-- B. Only the two newest events
-- C. Ten events, including four repeats
-- D. Only the first four events
+**16. A tool saves `user:diet`, and each chat is saved to memory. The instruction includes `{user:diet?}`, but the agent has no memory tool. In a new chat, what reaches the model from the earlier one?**
+- A. The diet value, but not remarks that were only spoken in that chat
+- B. The diet value and every remark, because both were saved for the user
+- C. Only the spoken remarks, because memory replaces user-scoped state
+- D. Neither of them, because a new chat begins with no stored information
 
 ## Part B: Design and debugging (4 marks each)
 
