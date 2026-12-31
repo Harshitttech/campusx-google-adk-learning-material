@@ -45,4 +45,4 @@ The company runs on Google Cloud. Its developers know Java. A delivery partner a
 A design report in which each choice has a reason and at least one trade-off is recognised. More than one answer can earn full marks if it is well justified.
 
 ## Submission Instructions
-Submit one file named `video1_<your_name>.md` or `.pdf`, with headings Task 1 to Task 5.
+Submit one file named `video1_<your_name>.md` or `.pdf`, with headings Task 1 to Task 5. Push this file to a GitHub repository and share the link.

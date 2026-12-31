@@ -40,4 +40,4 @@ You will be able to:
 After a restart, Meera's seat choice can be found from a new session. Kabir cannot see it. The database holds user messages only.
 
 ## Submission
-Submit `trip_agent/agent.py`, `trip_agent/__init__.py`, `run_agent.py` and `report.md` (Tasks 1 and 6, plus terminal output), using the method your instructor specifies. Do not submit `.env` or the database.
+Submit `trip_agent/agent.py`, `trip_agent/__init__.py`, `run_agent.py` and `report.md` (Tasks 1 and 6, plus terminal output), by pushing them to a GitHub repository and sharing the link. Do not submit `.env` or the database.

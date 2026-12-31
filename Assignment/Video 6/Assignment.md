@@ -40,4 +40,4 @@ Test users: `asha` and `ravi`.
 The app runs from the terminal. A price question shows a tool call, a tool result and a final text in one invocation. Chats stay separate, private and available after a restart.
 
 ## Submission
-Submit `shop_agent/agent.py`, `shop_agent/__init__.py`, `app.py` and `report.md` with terminal output for all four tests, using the method your instructor specifies. Do not submit `.env` or the database file.
+Submit `shop_agent/agent.py`, `shop_agent/__init__.py`, `app.py` and `report.md` with terminal output for all four tests, by pushing them to a GitHub repository and sharing the link. Do not submit `.env` or the database file.

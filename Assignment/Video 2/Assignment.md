@@ -32,4 +32,4 @@ You will be able to:
 A working bot that guides instead of solving, evidence from two sessions, one inspected trace, a running API service and a short model comparison. Exact wording of replies may differ.
 
 ## Submission
-Submit a folder `video2_<your_name>` containing `lab_hint_bot/agent.py`, `lab_hint_bot/__init__.py` and `report.md` with answers and screenshots.
+Submit a folder `video2_<your_name>` containing `lab_hint_bot/agent.py`, `lab_hint_bot/__init__.py` and `report.md` with answers and screenshots. Push this file to a GitHub repository and share the link.
